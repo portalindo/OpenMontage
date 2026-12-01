@@ -171,6 +171,17 @@ And when a run is done, hit **▶ REPLAY RUN** — the whole production replays 
 
 ---
 
+## Install As A Claude Code Plugin
+
+The repo ships a plugin marketplace with OpenMontage's skills and slash commands:
+
+```
+/plugin marketplace add portalindo/OpenMontage
+/plugin install openmontage@openmontage
+```
+
+The plugin only gives Claude the skills and commands. The pipeline tools, Remotion composer, and config live in the repository, so clone it to run a full production. The catalog is generated; after changing `.claude/skills` or `.claude/commands`, run `python3 scripts/build-claude-marketplace.py --repo portalindo/OpenMontage`, and use `--check` to verify it.
+
 ## Quick Start
 
 ### Prerequisites

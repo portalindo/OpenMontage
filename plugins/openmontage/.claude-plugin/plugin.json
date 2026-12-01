@@ -1,0 +1,18 @@
+{
+  "name": "openmontage",
+  "description": "OpenMontage skills (49) and slash commands (4). Pipeline tools need a clone of the repository.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/OpenMontage",
+  "repository": "https://github.com/portalindo/OpenMontage",
+  "license": "AGPL-3.0",
+  "keywords": [
+    "video",
+    "remotion",
+    "ffmpeg",
+    "agents",
+    "skills"
+  ]
+}

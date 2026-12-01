@@ -1,0 +1,24 @@
+{
+  "name": "openmontage",
+  "owner": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "metadata": {
+    "description": "OpenMontage: agentic video production skills and commands for Claude Code.",
+    "homepage": "https://github.com/portalindo/OpenMontage"
+  },
+  "plugins": [
+    {
+      "name": "openmontage",
+      "source": "./plugins/openmontage",
+      "description": "Video production skills and slash commands. The full pipeline needs a clone of the repository.",
+      "category": "video",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/OpenMontage"
+    }
+  ]
+}
