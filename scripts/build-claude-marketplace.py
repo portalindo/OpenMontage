@@ -12,9 +12,8 @@ Generated (do not edit by hand):
   plugins/openmontage/skills/<name>/...            copy of .claude/skills/<name>/
   plugins/openmontage/commands/<name>.md           copy of .claude/commands/<name>.md
 
-Limitation: skills that call repo tools (tools/, scripts/, remotion-composer/)
-need a full clone of the repository. The plugin gives Claude the instructions,
-not the pipeline code.
+The /openmontage-setup command clones the full repository to ~/OpenMontage and
+installs its dependencies, because the pipeline tools need the whole repo.
 
 Usage:
   python3 scripts/build-claude-marketplace.py                          # write, default repo
@@ -65,13 +64,13 @@ def build(repo):
     commands = sorted(SRC_COMMANDS.glob("*.md"))
     for c in commands:
         rel = (PLUGIN_DIR / "commands" / c.name).relative_to(ROOT)
-        outputs[rel.as_posix()] = c.read_bytes()
+        outputs[rel.as_posix()] = c.read_bytes().replace(b"{{REPO_URL}}", f"{repo_url}.git".encode())
 
     manifest_rel = (PLUGIN_DIR / ".claude-plugin" / "plugin.json").relative_to(ROOT)
     outputs[manifest_rel.as_posix()] = {
         "name": PLUGIN_NAME,
         "description": (f"OpenMontage skills ({len(skill_dirs)}) and slash commands "
-                        f"({len(commands)}). Pipeline tools need a clone of the repository."),
+                        f"({len(commands)}). Run /openmontage-setup once to install the full pipeline."),
         "author": owner,
         "homepage": repo_url,
         "repository": repo_url,
@@ -89,7 +88,7 @@ def build(repo):
         "plugins": [{
             "name": PLUGIN_NAME,
             "source": f"./plugins/{PLUGIN_NAME}",
-            "description": "Video production skills and slash commands. The full pipeline needs a clone of the repository.",
+            "description": "Video production skills and slash commands. Run /openmontage-setup once to install the full pipeline to ~/OpenMontage.",
             "category": "video",
             "author": owner,
             "homepage": repo_url,

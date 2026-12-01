@@ -3,6 +3,8 @@ description: Animate a SUPPLIED drawing/photo of a character with real motion ca
 argument-hint: [path to drawing] [motion: dance|walk|jump|wave]
 ---
 
+> **Requires the full repository.** If `~/OpenMontage` does not exist yet, run `/openmontage-setup` first. Run every tool, script, and path below from `~/OpenMontage`.
+
 Read `skills/creative/animated-drawing.md`, then set up and run Meta's open-source **AnimatedDrawings** to animate the supplied drawing with the requested motion.
 
 - Use this only when the user *has* a humanoid drawing/photo to animate. To create a vector doodle from scratch that draws itself → use `/ink-art` instead.
