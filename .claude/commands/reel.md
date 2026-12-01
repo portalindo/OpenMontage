@@ -3,6 +3,8 @@ description: Produce or work on a video using the OpenMontage skills and pipelin
 argument-hint: <what you want made or worked on>
 ---
 
+> **Requires the full repository.** If `~/OpenMontage` does not exist yet, run `/openmontage-setup` first. Run every tool, script, and path below from `~/OpenMontage`.
+
 Treat the following as a full OpenMontage production/work request and handle it using this repo's skills — do not improvise outside of them:
 
 **Request:** $ARGUMENTS

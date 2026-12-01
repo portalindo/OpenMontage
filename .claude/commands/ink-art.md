@@ -3,6 +3,8 @@ description: Hand-drawn ink-on-white doodle animation — a character that draws
 argument-hint: [what to animate]
 ---
 
+> **Requires the full repository.** If `~/OpenMontage` does not exist yet, run `/openmontage-setup` first. Run every tool, script, and path below from `~/OpenMontage`.
+
 Read `skills/creative/ink-theater.md` (the metaphor method, color grammar, mined archetypes) and `ink-theater/README.md` (engine API, determinism, the SVG-text font gotcha), then build the piece described below.
 
 - Use the **Ink Theater** engine (`ink-theater/ink-theater.js`): variable-width ink strokes, seek-safe boil, closed-form spring eases, FABRIK IK, the contraption grammar.

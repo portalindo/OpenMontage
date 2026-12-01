@@ -180,7 +180,7 @@ The repo ships a plugin marketplace with OpenMontage's skills and slash commands
 /plugin install openmontage@openmontage
 ```
 
-The plugin only gives Claude the skills and commands. The pipeline tools, Remotion composer, and config live in the repository, so clone it to run a full production. The catalog is generated; after changing `.claude/skills` or `.claude/commands`, run `python3 scripts/build-claude-marketplace.py --repo portalindo/OpenMontage`, and use `--check` to verify it.
+Then run `/openmontage-setup` once. It clones the full repository to `~/OpenMontage` and installs the Python and Node dependencies, so the pipeline tools work. Add your API keys to `~/OpenMontage/.env` afterwards. The catalog is generated: after changing `.claude/skills` or `.claude/commands`, run `python3 scripts/build-claude-marketplace.py --repo portalindo/OpenMontage`, and use `--check` to verify it.
 
 ## Quick Start
 

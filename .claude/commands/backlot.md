@@ -3,6 +3,8 @@ description: Open the Backlot living storyboard — the browser board that shows
 argument-hint: [project-id (optional — defaults to the current/most recent project)]
 ---
 
+> **Requires the full repository.** If `~/OpenMontage` does not exist yet, run `/openmontage-setup` first. Run every tool, script, and path below from `~/OpenMontage`.
+
 Open the Backlot board for the requested project:
 
 ```bash
